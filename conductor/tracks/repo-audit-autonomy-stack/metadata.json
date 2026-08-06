@@ -1,6 +1,0 @@
-{
-  "id": "repo-audit-autonomy-stack",
-  "name": "Autonomy Stack Go2 Repository Audit",
-  "status": "completed",
-  "dependencies": ["system-engineering"]
-}
