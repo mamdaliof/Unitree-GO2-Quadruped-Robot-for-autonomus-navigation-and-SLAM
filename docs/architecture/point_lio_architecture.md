@@ -2,6 +2,9 @@
 
 These diagrams provide a comprehensive, explainable overview of the `point_lio_unilidar` architecture and its integration into the complete Unitree Go2 autonomy stack (`base_autonomy`).
 
+> [!NOTE]
+> For concept-to-code mapping and SLAM algorithm swap modularity (Point-LIO ➔ A-LOAM), see [concept_code_slam_modularity_graph.md](file:///home/mamdaliof/Documents/GitHub/mamdaliof-obsidian/02-Projects/learning-factory-project/docs/architecture/concept_code_slam_modularity_graph.md).
+
 ---
 
 ## 1. System Architecture & ROS 2 Topic Graph
